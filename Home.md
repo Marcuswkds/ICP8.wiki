@@ -39,8 +39,8 @@ Question 3 Code and Accuracy Score.
 ![image](https://user-images.githubusercontent.com/72952948/111019927-ee7e2480-8387-11eb-8ab4-daaae01713b5.png)
 ![image](https://user-images.githubusercontent.com/72952948/111019932-fdfd6d80-8387-11eb-9cd0-b0b2dc06760d.png)
 
-Video Link: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ce6495da-d199-4298-b8fb-ace3005d36b3
+Video Link: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ce8dc0bc-3a36-450c-8184-acea0055d7cd
 
 # Conclusion
 
-This week I was able to learn about how classifiers can affect the accuracy score of a given source code. I also learned to implement different learning methods on a data set that was scraped from a webpage using modules from NLTK. I learned the definition of each method before implementing them in order to get a better idea of what they do, and why it is important to use them.
+This week I was able to learn about how the number of dense layers can affect the accuracy score of a given source code. I also learned that normalizing the data using the StandardScaler () function will also affect the accuracy of a dataset positively. I learned the difference between machine learning and deep learning and why it is important that we use Deep Learning methods. 
