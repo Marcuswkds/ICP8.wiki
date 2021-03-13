@@ -1,5 +1,6 @@
 
 In Class Programming for Deep Learning and its importance, how to build a neural network and the implementation of neural networks along with Keras modules. 
+
 Marcus Wong Ken Ji
 
 3/12/2021
