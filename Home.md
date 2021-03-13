@@ -30,30 +30,14 @@ Question 2 Code and Accuracy score.
 ![image](https://user-images.githubusercontent.com/72952948/111019807-1ae57100-8387-11eb-9aa0-35d3a4cc3334.png)
 
 
-Word and Sentence tokens.
+# Question 3
 
-![image](https://user-images.githubusercontent.com/72952948/110197909-321ae080-7e14-11eb-867a-55560dfab6f0.png)
+For Question 3, I repeated most of the steps in Question 2 but I normalized the data using the StandardScaler() function to see how it would affect the accuracy score on the breastcancer.csv dataset. After normalizing the data, I obtained an accuracy score of 0.9580419659614563. I was able to observe that the accuracy improved after normalizing the data using the StandardScaler() function.
 
-Parts of speech.
+Question 3 Code and Accuracy Score.
 
-![image](https://user-images.githubusercontent.com/72952948/110197925-52e33600-7e14-11eb-91cc-5a867f9a550e.png)
-
-Lancaster, Porter and Snowball stemmers.
-
-![image](https://user-images.githubusercontent.com/72952948/110197950-71493180-7e14-11eb-95a6-99eb4c299e80.png)
-
-Lemmatization.
-
-![image](https://user-images.githubusercontent.com/72952948/110197970-9b025880-7e14-11eb-9980-79909dc8695c.png)
-
-Trigrams.
-
-![image](https://user-images.githubusercontent.com/72952948/110197984-b1a8af80-7e14-11eb-91dc-e91ad97dbbaa.png)
-
-Named Entity Recognition.
-
-![image](https://user-images.githubusercontent.com/72952948/110197995-cdac5100-7e14-11eb-86bf-82b21f18d4ef.png)
-
+![image](https://user-images.githubusercontent.com/72952948/111019927-ee7e2480-8387-11eb-8ab4-daaae01713b5.png)
+![image](https://user-images.githubusercontent.com/72952948/111019932-fdfd6d80-8387-11eb-9cd0-b0b2dc06760d.png)
 
 Video Link: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ce6495da-d199-4298-b8fb-ace3005d36b3
 
