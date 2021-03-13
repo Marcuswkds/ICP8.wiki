@@ -1,41 +1,34 @@
 
-In Class Programming for NLTK libraries, multiple techniques such as stemming, tokenization, n-grams, lemmatization, named entity recognition, and parts of speech tagging.
-
+In Class Programming for Deep Learning and its importance, how to build a neural network and the implementation of neural networks along with Keras modules. 
 Marcus Wong Ken Ji
 
-3/6/2021
+3/12/2021
 
-Description of ICP: Learning and using NLTK libraries, observing accuracy with different classifiers and vectorizers, using multiple techniques such as stemming, tokenization, n-grams, lemmatization, named entity recognition, and parts of speech tagging.
+Description of ICP: Learning the importance of Deep Learning, how to build a neural network and the implementation of neural networks along with Keras modules. 
 
 # Question 1.
 
-I begin by running the text_classification.py to get the initial accuracy using the Naives Bayes method and obtained an accuracy score of 0.7738980350504514.Then, I imported the LinearSVC method from the sklearn.svm library and changed the the MultinomialNB classifier with LinearSVC and obtained an accuracy of 0.8531598513011153. Then, I set the TfidfVectorizer ngram_range argument to (1,2) in order to use Bigrams to obtain my second accuracy score of 0.8574083908656399. Lastly I added the tfidf vectorizer argument stop_words='english' and obtained my third accuracy score of 0.8562134891131173. I observed that the accuracy increased when I changed the classifier and ngram range, but decreased when I added the stop_words argument.
+I begin by running the basicOP.py to get the initial accuracy using just one hidden layer and obtained an accuracy score of 0.6822916865348816.Then, I modified the existing code by adding more dense layers to see how the accuracy would change. I added two more hidden layers with 30 and 40 nodes respectively and obtained an accuracy of 0.7239583134651184. I was able to observe that the accuracy improved when using more than one hidden layer.
 
-text_classification code and accuracy score.
+basicOP code and accuracy score.
 
-![image](https://user-images.githubusercontent.com/72952948/110197606-4fe74600-7e12-11eb-9de5-daa83de1942f.png)
+![image](https://user-images.githubusercontent.com/72952948/111019551-88909d80-8385-11eb-9335-a3b58ff7edf3.png)
+![image](https://user-images.githubusercontent.com/72952948/111019560-a100b800-8385-11eb-9165-3e535fd2ed51.png)
 
-Q1(a) code and accuracy score.
+Question 1 Code and Accuracy score.
 
-![image](https://user-images.githubusercontent.com/72952948/110197542-d4859480-7e11-11eb-9fe8-fb2a1efa0143.png)
-
-Q1(b) code and accuracy score.
-
-![image](https://user-images.githubusercontent.com/72952948/110197568-0a2a7d80-7e12-11eb-91e7-f74a32eb6dd3.png)
-
-Q1(c) code and accuracy score.
-
-![image](https://user-images.githubusercontent.com/72952948/110197601-3b0ab280-7e12-11eb-904c-7a4ecc7a33a8.png)
+![image](https://user-images.githubusercontent.com/72952948/111019585-c1c90d80-8385-11eb-924c-2a64d50b4e3f.png)
+![image](https://user-images.githubusercontent.com/72952948/111019595-d3121a00-8385-11eb-9cd4-051447c140d0.png)
 
 # Question 2.
 
-For Question 2, I began by immporting packages for web scraping and modules from nltk. Then, I scraped information from the given webpage and parsed that information from the webpage content. Next, I extracted the text from the parsed webpage content and opened a .txt file named "input.txt" in order to write in it. After that, I implemented several methods such as tokenization, parts of speech, stemming, lemmatization, trigrams, and named entity recognition and saved that information into the "input.txt" file.
+For Question 2, I began by making the appropriate changes to the source code such as changing the data source to the breastcancer.csv dataset. Then, I removed the Unnamed:32 which contained null values and converted the dataset into numerical values in order to split it into the testing and training sets respectively. After that, I repeated most of the steps in question 1 and added the same amount of dense layers but changing the input dim to 30 and obtained an accuracy of 0.88111889362335.
 
-Question 2 Code.
+Question 2 Code and Accuracy score.
 
-![image](https://user-images.githubusercontent.com/72952948/110197816-b882f280-7e13-11eb-9ccb-9319ced2c21e.png)
-![image](https://user-images.githubusercontent.com/72952948/110197841-d0f30d00-7e13-11eb-929c-6e20d6f955ea.png)
-![image](https://user-images.githubusercontent.com/72952948/110197855-e0725600-7e13-11eb-9724-8cf282acd452.png)
+![image](https://user-images.githubusercontent.com/72952948/111019789-fc7f7580-8386-11eb-8d5a-bc4262032302.png)
+![image](https://user-images.githubusercontent.com/72952948/111019807-1ae57100-8387-11eb-9aa0-35d3a4cc3334.png)
+
 
 Word and Sentence tokens.
 
